@@ -1,0 +1,22 @@
+{
+  "Qwen4-max": {
+    "api_key": "YOUR_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "qwen4-max"
+  },
+  "KIMI-k3.1-pro": {
+    "api_key": "YOUR_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "kimi-k3.1-pro"
+  },
+  "DeepSeek-V4.1-Flash-1017": {
+    "api_key": "YOUR_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "deepseek-v4.1-flash"
+  },
+  "Llama 4 Maverick": {
+    "api_key": "YOUR_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "llama-4-maverick"
+  }
+}

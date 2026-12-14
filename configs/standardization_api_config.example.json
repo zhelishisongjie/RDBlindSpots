@@ -1,0 +1,16 @@
+{
+  "embedding_api": {
+    "api_key": "YOUR_EMBEDDING_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "text-embedding-3-large"
+  },
+  "ontology_aligner_llm_api": {
+    "api_key": "YOUR_LLM_API_KEY",
+    "base_url": "https://api.example.com/v1",
+    "model": "gpt-6.1-sol"
+  },
+  "local_runtime": {
+    "concurrency": 10,
+    "requests_per_minute": 0
+  }
+}

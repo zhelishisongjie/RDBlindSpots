@@ -1,0 +1,13 @@
+# Core scientific computing, statistics, and plotting
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0
+matplotlib>=3.8.0
+openpyxl>=3.1.0
+tqdm>=4.66.0
+
+# Optional: required only when re-running LLM inference or full OntologyAligner standardization
+openai>=1.40.0
+torch>=2.1.0
+chromadb>=0.5.0

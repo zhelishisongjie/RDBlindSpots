@@ -1,0 +1,31 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Local API credentials (NEVER commit real keys)
+LLM_config.json
+standardlization_api_config.json
+standardization_api_config.json
+.env
+*.key
+
+# Large raw model outputs, checkpoints, and vector databases
+*_checkpoint.jsonl
+*_standardized.jsonl
+*_raw.xlsx
+*.tif
+*.tiff
+*.obo
+chroma_db/
+raw_sources/
+outputs/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+.vscode/
+.idea/
