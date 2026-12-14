@@ -1,8 +1,5 @@
-<h1 align="center">RDBlindSpots</h1>
+<h1 align="center">Shared blind spots and gene perplexity predict<br>rare-disease diagnostic failures in large language models</h1>
 
-<p align="center">
-  <strong>Shared blind spots and gene perplexity predict<br>rare-disease diagnostic failures in large language models</strong>
-</p>
 
 <p align="center">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-2f855a.svg" alt="MIT License"></a>
